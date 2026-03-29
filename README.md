@@ -1,32 +1,102 @@
-# Object Detection
+# 🚀 Custom Object Detection using YOLOv8, Faster R-CNN & RetinaNet
 
-Performs object detection using three model architectures: YOLOv8, Faster R-CNN, and RetinaNet. YOLOv8 is trained via the Ultralytics library, while Faster R-CNN and RetinaNet use Facebook's Detectron2 framework. Models are trained on a custom dataset sourced from Roboflow and evaluated with confusion matrices, precision-recall curves, and F1 curves.
+## 📌 Overview
 
-## Dataset
+This project implements an **end-to-end object detection pipeline** using three state-of-the-art deep learning models:
 
-A custom object detection dataset downloaded from Roboflow in YOLOv8 and COCO formats. The dataset is used for training and evaluation across all three model architectures.
+* YOLOv8 (Ultralytics)
+* Faster R-CNN (Detectron2)
+* RetinaNet (Detectron2)
 
-## Tech Stack
+The goal is to compare performance across different architectures on a **custom dataset** and evaluate their effectiveness using standard metrics.
 
-- Ultralytics (YOLOv8)
-- Detectron2 (Faster R-CNN, RetinaNet)
-- PyTorch
-- OpenCV (cv2)
-- Roboflow
-- MediaPipe
-- Matplotlib
-- Plotly
-- scikit-learn
-- Pandas
-- NumPy
+---
 
-## Results
+## 🧠 Features
 
-YOLOv8 achieves mAP50 of 0.426 and mAP50-95 of 0.299 after 5 epochs of training. Faster R-CNN and RetinaNet are trained using Detectron2 with decreasing loss over training iterations. All models are evaluated with confusion matrices and precision-recall curves.
+* 🔍 Multi-model object detection system
+* 📊 Performance comparison across architectures
+* 📈 Evaluation using:
 
-## How to Run
+  * Confusion Matrix
+  * Precision-Recall Curve
+  * F1 Score Curve
+* ⚡ GPU-based training on Google Colab
 
-1. This project is designed to run in **Google Colab** with GPU support.
-2. Open `Yolov8.ipynb` for the YOLOv8 training and inference pipeline.
-3. Open `RetinaNet_and_Faster_R_CNN.ipynb` for the Detectron2-based Faster R-CNN and RetinaNet pipelines.
-4. Follow the in-notebook instructions to install dependencies (ultralytics, detectron2, roboflow) and download the dataset.
+---
+
+## 🗂️ Dataset
+
+* Custom dataset from Roboflow
+* Available in:
+
+  * YOLO format
+  * COCO format
+* Used for training and evaluation across all models
+
+---
+
+## ⚙️ Tech Stack
+
+* PyTorch
+* Ultralytics (YOLOv8)
+* Detectron2 (Faster R-CNN, RetinaNet)
+* OpenCV
+* Roboflow
+* NumPy, Pandas
+* Matplotlib, Plotly
+
+---
+
+## 📊 Results
+
+* YOLOv8:
+
+  * mAP50: 0.426
+  * mAP50-95: 0.299
+* Faster R-CNN & RetinaNet:
+
+  * Successfully trained with decreasing loss
+* Evaluation includes:
+
+  * Precision-Recall curves
+  * Confusion matrices
+
+---
+
+## 📁 Project Structure
+
+```
+├── Yolov8.ipynb
+├── RetinaNet_and_Faster_R_CNN.ipynb
+├── requirements.txt
+├── README.md
+```
+
+---
+
+## 🎯 Key Learnings
+
+* Implemented multiple object detection architectures
+* Understood trade-offs between speed and accuracy
+* Worked with real-world dataset formats (YOLO & COCO)
+* Evaluated models using industry-standard metrics
+
+---
+
+## 🔥 Future Improvements
+
+* Real-time detection using webcam
+* Deployment using Flask/FastAPI
+* Hyperparameter tuning for better accuracy
+* Larger dataset training
+
+---
+
+## 🤝 Contributing
+
+Feel free to fork and improve the project!
+
+---
+
+## ⭐ If you like this project, give it a star!
